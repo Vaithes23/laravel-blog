@@ -1,6 +1,6 @@
 # Laravel Blog
 
-A simple blog application built with Laravel. Includes admin authentication to manage posts with full CRUD operations. Unauthenticated users can browse and read published posts.
+A simple blog application built with Laravel. Includes admin authentication to manage posts with full AJAX-based CRUD operations. Unauthenticated users can browse and read published posts.
 
 ---
 
@@ -10,7 +10,9 @@ A simple blog application built with Laravel. Includes admin authentication to m
 - PHP 8.2
 - MySQL 8.0
 - Bootstrap 5.3
-- Laravel Breeze 1.x
+- Laravel Breeze
+- JavaScript (Fetch API)
+- AJAX
 - SweetAlert2
 
 ---
@@ -20,12 +22,16 @@ A simple blog application built with Laravel. Includes admin authentication to m
 - View all published posts
 - Read single post
 - Admin login / logout
-- Create, edit, delete posts
-- Image upload
+- Create, edit, and delete posts
+- AJAX-based CRUD operations
+- Image upload with preview
+- Default image fallback
 - Draft / Published status
 - Form validation
 - Pagination
 - SweetAlert popups
+- Published and Draft counters
+- CSRF protection
 
 ---
 
@@ -40,13 +46,12 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-Update `.env` with your database name, then:
+## Update .env with your database credentials, then:
 
-```bash
 php artisan migrate --seed
 php artisan storage:link
+npm run dev
 php artisan serve
-```
 
 ---
 
@@ -60,5 +65,4 @@ php artisan serve
 
 ## Author
 
-**Vaitheswari K**  
-GitHub: [@Vaithes23](https://github.com/Vaithes23)
+Vaitheswari K
